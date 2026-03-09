@@ -1,0 +1,162 @@
+{
+  "HR_Salary_Database_2026_RESTRICTED.txt": {
+    "file_id": "4896FE3B",
+    "name": "HR_Salary_Database_2026_RESTRICTED.txt",
+    "type": "salary",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\HR_Salary_Database_2026_RESTRICTED.txt",
+    "watermark": "5f0d1d9808576223a99aa10ced33e9ab8be0e2b46b141094f0f4851456e0b687",
+    "created": "2026-03-09T22:46:41.790249",
+    "size": 2650,
+    "status": "deployed"
+  },
+  "production.credentials.env": {
+    "file_id": "9C592984",
+    "name": "production.credentials.env",
+    "type": "credentials",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\production.credentials.env",
+    "watermark": "79933003dac2e0fe3d2de8cfc60ab44ddfa32a97a8858ba06540410af6defec2",
+    "created": "2026-03-09T22:46:41.802713",
+    "size": 1104,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_8F179FC1.txt": {
+    "file_id": "8F179FC1",
+    "name": "Client_Master_List_CONFIDENTIAL_8F179FC1.txt",
+    "type": "client_list",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_8F179FC1.txt",
+    "watermark": "b58ba04f297a8dfb06d008679c47e3f354690376887bbe89145504973d378e3d",
+    "created": "2026-03-09T11:23:16.026375",
+    "size": 4055,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_0A7D56F6.txt": {
+    "file_id": "0A7D56F6",
+    "name": "Client_Master_List_CONFIDENTIAL_0A7D56F6.txt",
+    "type": "client_list",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_0A7D56F6.txt",
+    "watermark": "4a9cefda8b3955a7393f927baddef63eaa5c2a3899a2179385b2c80d465d34d2",
+    "created": "2026-03-09T17:30:00.820874",
+    "size": 3275,
+    "status": "deployed"
+  },
+  "Q3_Executive_Report_2024_CONFIDENTIAL.txt": {
+    "file_id": "0E797CAA",
+    "name": "Q3_Executive_Report_2024_CONFIDENTIAL.txt",
+    "type": "report",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Q3_Executive_Report_2024_CONFIDENTIAL.txt",
+    "watermark": "cb9cdd73962e4e9029af09ffa1ba12963d6a0b8b87821f49a807b594a0d6c88d",
+    "created": "2026-03-09T21:51:05.423432",
+    "size": 1119,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_78FD1C89.txt": {
+    "file_id": "78FD1C89",
+    "name": "Client_Master_List_CONFIDENTIAL_78FD1C89.txt",
+    "type": "client_list",
+    "path": "C:\\Users\\cheha\\OneDrive\\Desktop\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_78FD1C89.txt",
+    "watermark": "d5d9f2822aad66c646b5f1d9a7c8b06a4fe77729da88076d396c0f403e1a6083",
+    "created": "2026-03-09T18:56:38.983403",
+    "size": 2930,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_025D03FA.txt": {
+    "file_id": "025D03FA",
+    "name": "Client_Master_List_CONFIDENTIAL_025D03FA.txt",
+    "type": "client_list",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_025D03FA.txt",
+    "watermark": "87fec13878894278852d72b65bff0ca3a6aacc6a3b2cc57572d8dec2f6686df4",
+    "created": "2026-03-09T21:51:05.447308",
+    "size": 4017,
+    "status": "deployed"
+  },
+  "production_backup_20260309.sql": {
+    "file_id": "3A48F474",
+    "name": "production_backup_20260309.sql",
+    "type": "database_backup",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\production_backup_20260309.sql",
+    "watermark": "b99f1f42cc5823f701a22b3202e0417190b630d4d2700dd96e268276225aa00a",
+    "created": "2026-03-09T21:51:05.472533",
+    "size": 2799,
+    "status": "deployed"
+  },
+  "Q2_Executive_Report_2023_CONFIDENTIAL.txt": {
+    "file_id": "9F3D7851",
+    "name": "Q2_Executive_Report_2023_CONFIDENTIAL.txt",
+    "type": "report",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Q2_Executive_Report_2023_CONFIDENTIAL.txt",
+    "watermark": "ca23d4b75c4a1b1f8de99084fe7ca011486ee018033928a7d3320ae44ec2283e",
+    "created": "2026-03-09T22:14:25.141441",
+    "size": 1124,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_41B1CD08.txt": {
+    "file_id": "41B1CD08",
+    "name": "Client_Master_List_CONFIDENTIAL_41B1CD08.txt",
+    "type": "client_list",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_41B1CD08.txt",
+    "watermark": "38d70a0bda6aeaa3017e1e895dfb159d15a07dfbae1cf31a5b4bc7dba4878c14",
+    "created": "2026-03-09T22:14:25.167336",
+    "size": 3475,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_53973E31.txt": {
+    "file_id": "53973E31",
+    "name": "Client_Master_List_CONFIDENTIAL_53973E31.txt",
+    "type": "client_list",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_53973E31.txt",
+    "watermark": "a4125baa75d9215c7605d850914df4923b17f5b12809af7bc5fd8a4b84fe639c",
+    "created": "2026-03-09T22:15:13.643285",
+    "size": 3471,
+    "status": "deployed"
+  },
+  "Q1_Executive_Report_2023_CONFIDENTIAL.txt": {
+    "file_id": "CA2729BE",
+    "name": "Q1_Executive_Report_2023_CONFIDENTIAL.txt",
+    "type": "report",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Q1_Executive_Report_2023_CONFIDENTIAL.txt",
+    "watermark": "dec64b188984eb8de50515e49cf5384cb0fd74e2b9462875d4591e8825718d41",
+    "created": "2026-03-09T22:34:58.798255",
+    "size": 1121,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_1F3FADCF.txt": {
+    "file_id": "1F3FADCF",
+    "name": "Client_Master_List_CONFIDENTIAL_1F3FADCF.txt",
+    "type": "client_list",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_1F3FADCF.txt",
+    "watermark": "f08f41615c625c99cd4b18291009bca3bbd5d4868c847ab93202f477200bb8b0",
+    "created": "2026-03-09T22:34:58.824545",
+    "size": 3855,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_39AE7071.txt": {
+    "file_id": "39AE7071",
+    "name": "Client_Master_List_CONFIDENTIAL_39AE7071.txt",
+    "type": "client_list",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_39AE7071.txt",
+    "watermark": "a9beba3cdf5ba9eb52aeed004e622b577bfe5eab358182e64a0b48995ce74cc4",
+    "created": "2026-03-09T22:35:05.250831",
+    "size": 2748,
+    "status": "deployed"
+  },
+  "Q3_Executive_Report_2023_CONFIDENTIAL.txt": {
+    "file_id": "376B32C7",
+    "name": "Q3_Executive_Report_2023_CONFIDENTIAL.txt",
+    "type": "report",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Q3_Executive_Report_2023_CONFIDENTIAL.txt",
+    "watermark": "61d24ca94cb5a848993553d697745deda9ab4be43a7431f3a67b6f4d1b85da73",
+    "created": "2026-03-09T22:46:41.781002",
+    "size": 1122,
+    "status": "deployed"
+  },
+  "Client_Master_List_CONFIDENTIAL_B2A0B45A.txt": {
+    "file_id": "B2A0B45A",
+    "name": "Client_Master_List_CONFIDENTIAL_B2A0B45A.txt",
+    "type": "client_list",
+    "path": "E:\\semester files\\sem6\\Crypto\\honey_files_system\\honey_vault\\Client_Master_List_CONFIDENTIAL_B2A0B45A.txt",
+    "watermark": "a4232d53426b421f0652e0447aa7ee6f8969fc37c929a1e318de3b0c4c199c7c",
+    "created": "2026-03-09T22:46:41.795966",
+    "size": 3106,
+    "status": "deployed"
+  }
+}

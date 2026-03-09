@@ -1,0 +1,34 @@
+CONFIDENTIAL SALARY DATABASE — HR RESTRICTED
+Export ID: SAL-4896FE3B
+Generated: 2026-03-09
+============================================================
+Employee Name             Role                                 Salary      Bonus Dept           
+-----------------------------------------------------------------------------------------------
+Michael Torres            Data Scientist                 $    85,748 $  49,401 Product        
+Emma Blackwood            Senior Engineer                $   146,175 $  25,138 Security       
+Lisa Petrov               Senior Engineer                $   293,612 $  22,639 Engineering    
+Anna Müller               VP Engineering                 $   121,777 $  51,254 Finance        
+Robert Nakamura           Product Manager                $   203,630 $  68,928 Security       
+Emma Blackwood            Product Manager                $   158,895 $  79,798 Operations     
+Emma Blackwood            Director of Sales              $   268,279 $  44,345 Sales          
+Carlos Rivera             Security Analyst               $   248,353 $  68,504 Finance        
+Lisa Petrov               VP Engineering                 $   219,410 $  70,705 Product        
+Michael Torres            CTO                            $   281,211 $  51,103 Sales          
+Carlos Rivera             ML Engineer                    $   248,449 $  20,283 Engineering    
+David Okonkwo             Security Analyst               $   138,662 $  36,603 Product        
+Sarah Chen                ML Engineer                    $   248,771 $  33,162 Product        
+James Harrington          Product Manager                $   162,588 $  74,609 Engineering    
+Lisa Petrov               Product Manager                $    99,767 $  15,319 Product        
+Anna Müller               Director of Sales              $   151,535 $   8,978 Sales          
+Robert Nakamura           ML Engineer                    $   237,556 $  55,110 Product        
+Emma Blackwood            Security Analyst               $   151,204 $  50,390 Security       
+Lisa Petrov               CTO                            $   217,238 $  43,243 Finance        
+Michael Torres            Senior Engineer                $   163,312 $  59,254 Product        
+Priya Sharma              ML Engineer                    $   227,606 $  61,649 Finance        
+Priya Sharma              VP Engineering                 $   194,371 $  16,633 Security       
+
+Total Headcount: 18
+Total Salary Spend: $2,043,962
+WARNING: This file is monitored. Unauthorized access will be prosecuted.
+
+[WATERMARK_ID:4896FE3B] [HASH:5f0d1d9808576223...] [GENERATED:2026-03-09T22:46:41.789696]

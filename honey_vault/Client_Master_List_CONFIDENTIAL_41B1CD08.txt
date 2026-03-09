@@ -1,0 +1,130 @@
+CONFIDENTIAL CLIENT DATABASE
+Record ID: CLI-41B1CD08
+Last Updated: 2026-03-09
+CLASSIFICATION: TOP SECRET — SALES & LEGAL ONLY
+======================================================================
+
+[01] Client_Omega_725
+    Contact:  Carlos Rivera
+    Email:    carlos.river@coretech.io
+    Value:    $1,415,561
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[02] Client_Alpha_552
+    Contact:  Jennifer Walsh
+    Email:    jennifer.wal@zenith.com
+    Value:    $536,435
+    Sector:   Energy
+    NDA:      YES | Active Contract: YES
+
+[03] Client_Delta_378
+    Contact:  Ahmed Hassan
+    Email:    ahmed.hassan@apex-corp.net
+    Value:    $4,630,343
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[04] Client_Delta_486
+    Contact:  Lisa Petrov
+    Email:    lisa.petrov@apex-corp.net
+    Value:    $1,212,987
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[05] Client_Beta_960
+    Contact:  Priya Sharma
+    Email:    priya.sharma@apex-corp.net
+    Value:    $1,476,838
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[06] Client_Sigma_125
+    Contact:  Sarah Chen
+    Email:    sarah.chen@nexuscap.com
+    Value:    $4,274,738
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[07] Client_Alpha_281
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@zenith.com
+    Value:    $1,028,878
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[08] Client_Alpha_358
+    Contact:  James Harrington
+    Email:    james.harrin@coretech.io
+    Value:    $990,505
+    Sector:   Healthcare
+    NDA:      YES | Active Contract: YES
+
+[09] Client_Alpha_871
+    Contact:  Sarah Chen
+    Email:    sarah.chen@coretech.io
+    Value:    $1,679,904
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[10] Client_Alpha_172
+    Contact:  Carlos Rivera
+    Email:    carlos.river@zenith.com
+    Value:    $235,810
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[11] Client_Beta_718
+    Contact:  Anna Müller
+    Email:    anna.müller@nexuscap.com
+    Value:    $565,322
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[12] Client_Omega_286
+    Contact:  Sarah Chen
+    Email:    sarah.chen@coretech.io
+    Value:    $2,217,584
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[13] Client_Omega_307
+    Contact:  James Harrington
+    Email:    james.harrin@apex-corp.net
+    Value:    $2,550,701
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[14] Client_Omega_696
+    Contact:  Anna Müller
+    Email:    anna.müller@nexuscap.com
+    Value:    $3,358,882
+    Sector:   Defense
+    NDA:      YES | Active Contract: YES
+
+[15] Client_Gamma_367
+    Contact:  Jennifer Walsh
+    Email:    jennifer.wal@nexuscap.com
+    Value:    $2,126,003
+    Sector:   Technology
+    NDA:      YES | Active Contract: YES
+
+[16] Client_Gamma_978
+    Contact:  Emma Blackwood
+    Email:    emma.blackwo@zenith.com
+    Value:    $2,486,877
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+[17] Client_Omega_991
+    Contact:  Sarah Chen
+    Email:    sarah.chen@apex-corp.net
+    Value:    $3,316,638
+    Sector:   Financial Services
+    NDA:      YES | Active Contract: YES
+
+
+This document contains personally identifiable information (PII).
+Exfiltration of this data constitutes a federal crime.
+
+[WATERMARK_ID:41B1CD08] [HASH:38d70a0bda6aeaa3...] [GENERATED:2026-03-09T22:14:25.166033]
